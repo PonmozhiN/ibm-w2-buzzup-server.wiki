@@ -1,6 +1,7 @@
 distributor:
 ```
 {
+"moviePoster":"url",
 "distributorId":"String",
 "distributorName":"String",
 "distributorLocation":"String",
