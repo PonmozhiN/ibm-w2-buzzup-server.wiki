@@ -8,5 +8,5 @@ movie:{"movieId":"String",
 "movieName":"String",
 "movieDescription:"String",
 "movieGenre":"String ",
-"movieReleaseDate":" String "}
+"movieLanguage":" String "}
 }```
