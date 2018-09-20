@@ -7,6 +7,6 @@ distributor:
 movie:{"movieId":"String",
 "movieName":"String",
 "movieDescription:"String",
-"movieGenre":"String ",
+"movieGenre":["String1","String2"],
 "movieLanguage":" String "}
 }```
